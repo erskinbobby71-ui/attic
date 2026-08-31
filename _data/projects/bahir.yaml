@@ -15,7 +15,12 @@ source_repositories:
     - type: Git
 mailing_lists:
     - dev
-    - commits
+    - commits-----BEGIN PGP SIGNATURE-----
+
+iF0EABECAB0WIQRQ18gqwZM06jx1aZrznxh977Vd8QUCXXvItAAKCRDznxh977Vd
+8UnMAKCvXzSexvfzBAlNjACoycYPatqFWQCglCzojuyzIOU1qLvlUUmT8n3yqAE=
+=NinC
+-----END PGP SIGNATURE-----
     - reviews
     - user
 issue_trackers:
